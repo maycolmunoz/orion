@@ -26,3 +26,4 @@ opencode.json
 boost.json
 AGENTS.md
 .gemini/
+/.agents/mcp_config.json
