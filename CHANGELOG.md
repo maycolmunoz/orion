@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.2.0] - 2026-12-15
+
+MoonTenant, an optional module shipped disabled by default.
+
+### Added
+
+-   MoonTenant: optional module with its own provider, migrations and translations
+-   Shared-database multi-tenancy: tenants, tenant-scoped models and Super Admin tenant switcher
+
+### Security
+
+-   Dependency lock updated to fix package security advisories (`laravel/sail` ^1.71)
+
+### Changed
+
+-   `package-lock.json` updated
+
 ## [1.1.3] - 2026-10-29
 
 ### Changed
