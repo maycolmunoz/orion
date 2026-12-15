@@ -7,8 +7,8 @@ namespace Modules\MoonTenant\Traits;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Modules\MoonTenant\Models\Tenant;
-use Modules\MoonTenant\Scopes\TenantScope;
-use Modules\MoonTenant\Support\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantScope;
 
 trait BelongsToTenant
 {

@@ -6,7 +6,7 @@ use Illuminate\Foundation\Testing\LazilyRefreshDatabase;
 use Illuminate\Http\Request;
 use Modules\MoonTenant\Http\Middleware\ResolveTenant;
 use Modules\MoonTenant\MoonShine\Resources\Tenant\TenantResource;
-use Modules\MoonTenant\Support\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantContext;
 use Tests\TestCase;
 
 require_once __DIR__.'/helpers.php';

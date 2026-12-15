@@ -2,12 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Modules\MoonTenant\Scopes;
+namespace Modules\MoonTenant\Tenancy;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Scope;
-use Modules\MoonTenant\Support\TenantContext;
 
 class TenantScope implements Scope
 {

@@ -10,8 +10,8 @@ use Modules\MoonLaunch\Models\User;
 use Modules\MoonTenant\Http\Controllers\TenantSwitchController;
 use Modules\MoonTenant\Http\Middleware\ResolveTenant;
 use Modules\MoonTenant\MoonShine\Resources\Tenant\TenantResource;
-use Modules\MoonTenant\Scopes\TenantScope;
-use Modules\MoonTenant\Support\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantScope;
 use MoonShine\Contracts\Core\DependencyInjection\CoreContract;
 use MoonShine\Contracts\MenuManager\MenuManagerContract;
 use MoonShine\MenuManager\MenuItem;
@@ -32,7 +32,7 @@ class MoonTenantServiceProvider extends ServiceProvider
         $this->loadViewsFrom(__DIR__.'/../resources/views', 'moon-tenant');
 
         $this->registerMiddleware();
-        $this->registerModelScoping();
+        $this->registerScopes();
         $this->registerRoutes();
         $this->registerResources($core);
         $this->registerMenu($menu);
@@ -43,7 +43,7 @@ class MoonTenantServiceProvider extends ServiceProvider
         $this->app->make('router')->pushMiddlewareToGroup('moonshine', ResolveTenant::class);
     }
 
-    private function registerModelScoping(): void
+    private function registerScopes(): void
     {
         User::addGlobalScope(new TenantScope);
 

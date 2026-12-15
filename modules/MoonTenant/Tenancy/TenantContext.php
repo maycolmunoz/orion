@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Modules\MoonTenant\Support;
+namespace Modules\MoonTenant\Tenancy;
 
 class TenantContext
 {

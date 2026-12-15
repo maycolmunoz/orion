@@ -7,7 +7,7 @@ namespace Modules\MoonTenant\Http\Middleware;
 use Closure;
 use Illuminate\Http\Request;
 use Modules\MoonTenant\Models\Tenant;
-use Modules\MoonTenant\Support\TenantContext;
+use Modules\MoonTenant\Tenancy\TenantContext;
 use MoonShine\Laravel\MoonShineAuth;
 use Symfony\Component\HttpFoundation\Response;
 
