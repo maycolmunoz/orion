@@ -34,6 +34,7 @@ Logic lives in the modules, and each one is self-contained: drop the folder in a
 
 -   **[MoonLaunch](./modules/MoonLaunch/README.md)** — core, not optional. Users, roles, permissions, dashboard, install commands and the resource traits.
 -   **[MoonOrbit](./modules/MoonOrbit/README.md)** — optional, ships disabled. Settings, file manager, media library and activity log.
+-   **[MoonTenant](./modules/MoonTenant/README.md)** — optional, ships disabled. Shared-database multi-tenancy: tenants, tenant-scoped models and a Super Admin switcher.
 
 ## 🚀 Installation
 
